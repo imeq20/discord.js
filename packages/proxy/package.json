@@ -67,7 +67,7 @@
 		"@discordjs/rest": "workspace:^",
 		"@discordjs/util": "workspace:^",
 		"tslib": "^2.6.2",
-		"undici": "5.23.0"
+		"undici": "5.29.0"
 	},
 	"devDependencies": {
 		"@favware/cliff-jumper": "^2.1.1",
@@ -81,7 +81,7 @@
 		"eslint-formatter-pretty": "^5.0.0",
 		"prettier": "^3.0.2",
 		"supertest": "^6.3.3",
-		"tsup": "^7.2.0",
+		"tsup": "^8.3.5",
 		"turbo": "^1.10.13",
 		"typescript": "^5.2.2",
 		"vitest": "^0.34.3"

@@ -85,7 +85,7 @@
 		"jest-websocket-mock": "^2.4.1",
 		"mock-socket": "^9.2.1",
 		"prettier": "^3.0.2",
-		"tsup": "^7.2.0",
+		"tsup": "^8.3.5",
 		"turbo": "^1.10.13",
 		"tweetnacl": "^1.0.3",
 		"typescript": "^5.2.2"
