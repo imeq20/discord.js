@@ -86,7 +86,7 @@
 		"mock-socket": "^9.2.1",
 		"prettier": "^3.0.2",
 		"tsup": "^7.2.0",
-		"turbo": "^1.10.13",
+		"turbo": "^2.9.14",
 		"tweetnacl": "^1.0.3",
 		"typescript": "^5.2.2"
 	},
