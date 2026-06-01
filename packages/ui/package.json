@@ -82,12 +82,12 @@
 		"prettier": "^3.0.2",
 		"prop-types": "^15.8.1",
 		"storybook": "^7.3.2",
-		"turbo": "^1.10.13",
+		"turbo": "^2.9.14",
 		"typescript": "^5.2.2",
 		"unocss": "^0.55.3",
 		"vite": "^4.4.9",
 		"vite-plugin-dts": "^3.5.2",
-		"vitest": "^0.34.3"
+		"vitest": "^4.1.0"
 	},
 	"engines": {
 		"node": ">=16.11.0"
